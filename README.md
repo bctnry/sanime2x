@@ -19,5 +19,5 @@ you're expected to train it yourself (i don't know how good the thingy you need 
 
 ## license
 
-code & model is in cc0/public domain.
+code & model is in 0bsd/cc0/public domain.
 
